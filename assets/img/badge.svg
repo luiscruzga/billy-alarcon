@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="640" height="640">
+  <rect width="320" height="320" fill="#0b141b"/>
+  <g fill="none" stroke="#1d3a45" stroke-width="1.5">
+    <path d="M0 60h70l24 24M0 128h42l20 20M0 236h60l26-26M320 48h-58l-28 28M320 150h-44l-16-10M320 250h-66l-24-24M112 0v34l18 18M214 0v26l-20 20M96 320v-38l22-22M222 320v-30l-24-24"/>
+  </g>
+  <g fill="#22d3e6"><circle cx="94" cy="84" r="4"/><circle cx="62" cy="148" r="4"/><circle cx="86" cy="210" r="4"/><circle cx="234" cy="76" r="4"/><circle cx="260" cy="140" r="4"/><circle cx="230" cy="226" r="4"/></g>
+  <path d="M160 46l84 30v72c0 58-36 98-84 124-48-26-84-66-84-124V76z" fill="#10212a" stroke="#22d3e6" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M160 66l66 24v58c0 45-27 77-66 99-39-22-66-54-66-99V90z" fill="none" stroke="#7ee787" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <!-- monograma BA dibujado como trazos para no depender de fuentes -->
+  <g fill="none" stroke="#e4f1f4" stroke-width="11" stroke-linejoin="round" stroke-linecap="square">
+    <path d="M112 116v68M112 116h22l10 9v14l-10 10h-22M134 149l13 10v15l-11 10h-24"/>
+    <path d="M166 184v-46l20-22 20 22v46M166 160h40"/>
+  </g>
+</svg>

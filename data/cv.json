@@ -1,0 +1,373 @@
+{
+  "meta": {
+    "name": "Billy Donnie Alarcón Munizaga",
+    "shortName": "Billy Alarcón",
+    "initials": "BA",
+    "email": "bdalarcon12@gmail.com",
+    "phone": "+56 9 4581 0025",
+    "location": "Valparaíso, Chile",
+    "linkedin": "https://www.linkedin.com/in/billy-donnie-alarcon",
+    "linkedinLabel": "billy-donnie-alarcon",
+    "website": "https://luiscruzga.github.io/billy-alarcon",
+    "photo": "assets/img/badge.svg",
+    "photoPrint": "assets/img/badge.png",
+    "pdf": "Billy_Alarcon_CV",
+    "tools": ["Wazuh", "AlienVault OSSIM", "Security Onion", "Elastic Security", "TheHive", "Wireshark", "Nmap", "Metasploit", "Burp Suite", "Shodan", "TCPDump", "Netcat", "Nagios"]
+  },
+  "es": {
+    "title": "Ingeniero en Conectividad y Redes · Ciberseguridad",
+    "headline": "SOC · Análisis de vulnerabilidades · Hacking ético · Redes TCP/IP · Infraestructura Windows/Linux · Agentes de IA",
+    "roles": ["Analista de Ciberseguridad", "Ingeniero en Redes", "Analista SOC", "Hacking ético y vulnerabilidades", "Agentes de IA para seguridad"],
+    "tagline": "Conozco la red por dentro: la diseño, la opero, la vigilo y busco por dónde se puede romper.",
+    "availability": "Abierto a roles en redes y ciberseguridad",
+    "keys": ["operación SOC", "búsqueda de vulnerabilidades", "hacking ético", "agentes de IA", "redes TCP/IP", "perspectiva operacional integral"],
+    "summary": [
+      "Ingeniero en Conectividad y Redes titulado, con experiencia en ciberseguridad, operación SOC, redes, infraestructura TI, telecomunicaciones y coordinación de proyectos tecnológicos. Como Analista de Ciberseguridad / SOC N1 realicé monitoreo y análisis de eventos, identificación de patrones de amenazas, gestión y escalamiento de incidentes y soporte de plataformas de seguridad.",
+      "Complemento la defensa con una mirada ofensiva: conocimientos sólidos de hacking ético y búsqueda de vulnerabilidades, desde el reconocimiento y la enumeración hasta la validación de hallazgos con Nmap, Burp Suite, Metasploit y Shodan, siempre en entornos autorizados. Sumo conocimientos de agentes de IA para apoyar el análisis, la automatización y la documentación, con validación humana de los resultados.",
+      "Mi fortaleza diferencial es integrar seguridad con conocimiento práctico de redes TCP/IP, servidores Windows/Linux, virtualización e infraestructura, comprendiendo los incidentes desde una perspectiva operacional integral."
+    ],
+    "stats": [
+      { "value": 8, "suffix": "+", "label": "años en redes, infraestructura y ciberseguridad" },
+      { "value": 13, "suffix": "", "label": "herramientas de seguridad y monitoreo" },
+      { "value": 24, "suffix": "h", "label": "de hackatón, con el equipo ganador" },
+      { "value": 5, "suffix": "", "label": "áreas: SOC, redes, infraestructura, telecom y proyectos" }
+    ],
+    "focus": ["Ciberseguridad", "SOC", "Redes", "Vulnerabilidades", "Agentes de IA"],
+    "highlights": [
+      { "title": "Defensa · Blue team", "text": "Monitoreo, análisis inicial, documentación y escalamiento de incidentes como analista SOC N1 para clientes.", "where": "SOC N1 · Incidentes" },
+      { "title": "Ofensiva · Hacking ético", "text": "Reconocimiento, enumeración y búsqueda de vulnerabilidades en redes y aplicaciones web, en entornos autorizados.", "where": "Nmap · Burp Suite · Metasploit" },
+      { "title": "Redes de verdad", "text": "Routing, switching, cableado, planta externa y servidores: entiendo qué hay detrás de cada alerta porque lo he operado.", "where": "TCP/IP · Cisco · Ubiquiti" },
+      { "title": "IA aplicada a seguridad", "text": "Conocimientos de agentes de IA para acelerar el análisis, la automatización y la documentación, con criterio humano al final.", "where": "Agentes de IA · Python" }
+    ],
+    "method": {
+      "title": "Cómo trabajo",
+      "description": "Mi método para enfrentar un entorno, sea para defenderlo o para encontrar sus puntos débiles con autorización. Los agentes de IA apoyan cada etapa; la decisión final es humana.",
+      "steps": [
+        { "name": "Reconocer", "detail": "Mapear activos, servicios y exposición antes de sacar conclusiones." },
+        { "name": "Detectar", "detail": "Monitorear eventos y tráfico, y distinguir el ruido de la señal." },
+        { "name": "Analizar", "detail": "Cruzar la alerta con el contexto de red, servidores y servicios." },
+        { "name": "Responder", "detail": "Priorizar, escalar y coordinar con los equipos involucrados." },
+        { "name": "Reforzar", "detail": "Documentar hallazgos y proponer mejoras para que no se repita." }
+      ],
+      "tools": ["Nmap", "Shodan", "Wazuh", "Wireshark / TShark", "TheHive", "Agentes de IA"]
+    },
+    "experience": [
+      {
+        "role": "Ingeniero Coordinador de Proyectos de Acceso", "company": "INELCOM", "area": "Telecomunicaciones y redes de acceso",
+        "start": "2024-02", "end": "2026-03",
+        "bullets": [
+          "Gestioné y coordiné proyectos de telecomunicaciones y redes de acceso, con seguimiento técnico y operacional de cada etapa.",
+          "Supervisé proyectos de planta externa y participé en proyectos P2P, asegurando el cumplimiento de especificaciones técnicas y estándares de ejecución.",
+          "Revisé documentación técnica y diseños en AutoCAD, contrastándolos con los requerimientos del proyecto.",
+          "Coordiné equipos técnicos, proveedores y áreas involucradas, alineando prioridades, avances y dependencias.",
+          "Resolví incidencias y apliqué control de calidad sobre los trabajos, manteniendo la continuidad operacional."
+        ],
+        "stack": ["Redes de acceso", "Planta externa", "P2P", "AutoCAD", "Control de calidad", "Gestión de proveedores"]
+      },
+      {
+        "role": "Analista de Ciberseguridad / SOC N1", "company": "Hunter System Security SpA", "area": "Servicios de ciberseguridad",
+        "start": "2022-12", "end": "2023-12",
+        "bullets": [
+          "Monitoreé y analicé eventos de seguridad de clientes mediante plataformas de ciberseguridad, realizando la revisión y clasificación inicial de alertas propia de un SOC N1.",
+          "Identifiqué y analicé patrones de amenazas y posibles vulnerabilidades, relacionando los eventos con el contexto de red, servidores y servicios afectados.",
+          "Gestioné, documenté y escalé requerimientos e incidentes internos y de clientes, dejando registro de los antecedentes para dar continuidad al análisis.",
+          "Administré y di soporte a plataformas de seguridad, infraestructura y servidores.",
+          "Apoyé la instalación y configuración de soluciones de seguridad."
+        ],
+        "stack": ["SOC N1", "Monitoreo de eventos", "Análisis de amenazas", "Gestión de incidentes", "Escalamiento", "Vulnerabilidades"]
+      },
+      {
+        "role": "Ingeniero en Gestión de TI", "company": "Independiente", "area": "Empresas y pymes",
+        "start": "2021-11", "end": "2022-12",
+        "bullets": [
+          "Asesoré en TIC a empresas y pymes, levantando necesidades y proponiendo soluciones acordes a cada operación.",
+          "Administré y di soporte a sistemas y servidores Windows/Linux.",
+          "Resolví incidencias de forma remota e implementé soluciones de conectividad y cableado estructurado a pequeña escala."
+        ],
+        "stack": ["Windows", "Linux", "Soporte remoto", "Conectividad", "Cableado estructurado"]
+      },
+      {
+        "role": "Ingeniero de Proyectos", "company": "Pontificia Universidad Católica de Valparaíso (PUCV)", "area": "Educación superior",
+        "start": "2019-03", "end": "2021-10",
+        "bullets": [
+          "Organicé, desplegué y di soporte a redes, sistemas e infraestructura tecnológica.",
+          "Gestioné incidencias locales y remotas, desde el diagnóstico hasta la recuperación del servicio.",
+          "Desarrollé y coordiné proyectos de redes y telecomunicaciones según las especificaciones del cliente."
+        ],
+        "stack": ["Redes", "Infraestructura", "Telecomunicaciones", "Gestión de incidencias", "Proyectos"]
+      },
+      {
+        "role": "Administrador de Redes", "company": "Bluebyte Technologies", "area": "Servicios TI",
+        "start": "2017-04", "end": "2019-01",
+        "bullets": [
+          "Mantuve la red y desplegué equipos, routers, cableado estructurado y estaciones de trabajo.",
+          "Realicé levantamiento, mantenimiento y backup de servidores, resguardando la disponibilidad de la información.",
+          "Atendí a usuarios con soporte remoto y gestión mediante tickets, incluyendo sistemas Windows y aplicaciones corporativas."
+        ],
+        "stack": ["Routers", "Servidores", "Backup", "Windows", "Tickets", "Cableado estructurado"]
+      },
+      {
+        "role": "Soporte TI", "company": "PUCV · Colegio Rubén Castro · Atlas Export · CFT UCE Valpo", "area": "Experiencia adicional",
+        "start": "2008", "end": "2016",
+        "bullets": [
+          "Di soporte a usuarios, Windows/Microsoft Office, hardware, redes y servidores.",
+          "Trabajé en cableado, routers y tareas de backup y recuperación, la base práctica de mi perfil en redes."
+        ],
+        "stack": ["Soporte a usuarios", "Hardware", "Redes", "Backup / Recovery"]
+      }
+    ],
+    "skills": [
+      { "id": "soc", "icon": "shield", "group": "SOC y respuesta a incidentes", "items": ["Monitoreo de eventos", "Análisis de eventos", "Clasificación de alertas", "Gestión y escalamiento de incidentes", "Wazuh", "AlienVault OSSIM", "Security Onion", "Elastic Security", "TheHive"] },
+      { "id": "off", "icon": "bug", "group": "Hacking ético y vulnerabilidades", "items": ["Búsqueda de vulnerabilidades", "Reconocimiento y enumeración", "Kali Linux", "Nmap", "Burp Suite", "Metasploit", "Shodan", "Netcat", "OSINT", "Ingeniería social"] },
+      { "id": "ai", "icon": "bot", "group": "IA aplicada a seguridad", "items": ["Agentes de IA", "Automatización asistida por IA", "Análisis de eventos con apoyo de IA", "Documentación de hallazgos con IA", "Python", "Validación humana de resultados"] },
+      { "id": "net", "icon": "network", "group": "Redes y análisis de tráfico", "items": ["TCP/IP", "LAN / WAN", "Routing & Switching", "Cisco", "Ubiquiti", "Seguridad de redes", "Wireshark / TShark", "TCPDump", "Nagios", "Cableado estructurado", "Planta externa"] },
+      { "id": "infra", "icon": "server", "group": "Infraestructura y sistemas", "items": ["Windows Server", "Linux", "VMware", "VirtualBox", "Docker", "Backup / Recovery", "Administración de sistemas", "Hardware"] },
+      { "id": "ops", "icon": "briefcase", "group": "Operación y proyectos", "items": ["Coordinación de proyectos", "Troubleshooting", "Gestión de tickets", "Soporte remoto", "AutoCAD", "Git / GitHub", "TeamViewer", "AnyDesk"] }
+    ],
+    "education": [
+      { "degree": "Ingeniería en Conectividad y Redes", "school": "Duoc UC", "when": "Titulado, 2022" },
+      { "degree": "Administrador de Redes / Seguridad Informática y de Sistemas", "school": "Duoc UC", "when": "2012 – 2014" }
+    ],
+    "community": [
+      { "icon": "mic", "name": "Speaker", "org": "Semana de la Informática UPLA", "desc": "Charla sobre ingeniería social y seguridad de redes.", "tags": ["ingeniería-social", "redes"] },
+      { "icon": "trophy", "name": "Equipo ganador", "org": "Hackatón Duoc UC · 24 horas", "desc": "Solución tecnológica de inclusión mediante interpretación de voz e imágenes de lengua de señas.", "tags": ["hackatón", "inclusión"] },
+      { "icon": "users", "name": "Miembro fundador", "org": "OpenHack Chile", "desc": "Participación en iniciativas regionales de ciberseguridad.", "tags": ["comunidad", "ciberseguridad"] }
+    ],
+    "ui": {
+      "nav": { "about": "Perfil", "method": "Método", "experience": "Experiencia", "skills": "Arsenal", "community": "Comunidad", "contact": "Contacto" },
+      "about": "Perfil profesional", "experience": "Experiencia profesional", "skills": "Arsenal técnico", "community": "Logros y comunidad",
+      "education": "Formación", "contact": "¿Abrimos un canal seguro?",
+      "contactText": "Busco sumarme a un equipo de redes o ciberseguridad: SOC, análisis de vulnerabilidades, seguridad de redes o infraestructura. Escríbeme y conversemos.",
+      "downloadCv": "Descargar CV", "copied": "¡Email copiado! Pégalo en tu correo", "present": "Presente",
+      "searchPlaceholder": "Busca herramientas, empresas, roles… (ej: Wazuh, SOC, Cisco)", "searchHint": "Buscar", "noResults": "Sin resultados para", "results": "resultados",
+      "filterAll": "Todo", "years": "años", "years1": "año", "months": "meses", "months1": "mes",
+      "terminalHint": "⌘K para buscar · ` para la terminal · hay un mini CTF escondido y un código ↑↑↓↓←→←→BA",
+      "terminalWelcome": "Sesión iniciada como guest. Escribe 'help' para ver los comandos o 'ctf' si te gustan los desafíos.",
+      "highlights": "Qué aporto", "tools": "Herramientas", "lastRole": "Último rol", "contactCta": "Contactar", "dockRole": "Redes · Ciberseguridad",
+      "writeGmail": "Escribir en Gmail", "linkedinMsg": "Mensaje por LinkedIn", "clickToCopy": "Clic para copiar",
+      "location": "Ubicación", "degree": "Título", "focus": "Foco", "detail": "detalle", "pause": "Pausar", "play": "Reanudar",
+      "palMove": "navegar", "palOpen": "abrir", "ctfTitle": "Mini CTF: encuentra las 3 flags", "ctfText": "Este sitio esconde tres flags. Están a la vista de quien sabe mirar. Abre la terminal y escribe ctf para empezar.", "ctfBtn": "Abrir terminal"
+    },
+    "konami": {
+      "name": "Modo Red Team",
+      "breach": [
+        "$ nmap -sV firewall.rrhh.local",
+        "22/tcp    open   curiosidad",
+        "443/tcp   open   vacante-ciberseguridad",
+        "1337/tcp  open   cafe-de-entrevista",
+        "[*] Probando contraseña por defecto: 'cv_final_v7_ahora_si' ...",
+        "[+] Credenciales aceptadas",
+        "[*] Escalando privilegios: candidato -> entrevista ...",
+        "[+] Sesión root iniciada"
+      ],
+      "granted": "ACCESO CONCEDIDO",
+      "skip": "clic o tecla para saltar",
+      "file": "EXPEDIENTE DESCLASIFICADO",
+      "playerClass": "Redes · Blue team · Hacking ético",
+      "clearance": "NIVEL ROOT",
+      "statsTitle": "Atributos",
+      "stats": [
+        { "name": "Redes e infraestructura", "value": 95 },
+        { "name": "Búsqueda de vulnerabilidades", "value": 90 },
+        { "name": "Monitoreo SOC e incidentes", "value": 85 },
+        { "name": "Ingeniería social y OSINT", "value": 85 },
+        { "name": "Coordinación de proyectos", "value": 85 },
+        { "name": "Agentes de IA", "value": 80 }
+      ],
+      "statsNote": "Autoevaluación con fines lúdicos",
+      "abilitiesTitle": "Módulos cargados",
+      "abilities": ["Ver la red completa detrás de una alerta", "Pensar como atacante, actuar como defensor", "Traducir hallazgos a lenguaje de negocio", "Usar agentes de IA sin soltar el volante"],
+      "questsTitle": "Misiones",
+      "quests": [
+        { "label": "Hackatón de 24 horas", "value": "WIN" },
+        { "label": "Charla en UPLA", "value": "SPEAKER" },
+        { "label": "OpenHack Chile", "value": "FUNDADOR" },
+        { "label": "Hunter System Security", "value": "SOC N1" }
+      ],
+      "pitchTitle": "Resumen para tu ATS",
+      "pitch": "Billy Alarcón — Ingeniero en Conectividad y Redes, especializado en ciberseguridad. Experiencia como Analista SOC N1 (monitoreo, análisis y escalamiento de incidentes), administración de redes y servidores, y coordinación de proyectos de telecomunicaciones. Conocimientos de hacking ético, búsqueda de vulnerabilidades y agentes de IA. Herramientas: Wazuh, OSSIM, Security Onion, Elastic Security, TheHive, Wireshark, Nmap, Burp Suite, Metasploit. {location} · {email} · {linkedin} · {website}",
+      "copyPitch": "Copiar resumen", "pitchCopied": "Resumen copiado", "invite": "Invitar a entrevista",
+      "inviteSubject": "Invitación a entrevista — Redes / Ciberseguridad",
+      "inviteBody": "Hola Billy,\n\nVi tu CV online y me gustaría conversar contigo sobre una oportunidad.\n\nEmpresa:\nRol:\nModalidad:\nDisponibilidad para una llamada:\n\nSaludos,",
+      "download": "Descargar CV", "close": "Cerrar", "hint": "ESC para cerrar sesión"
+    }
+  },
+  "en": {
+    "title": "Connectivity & Network Engineer · Cybersecurity",
+    "headline": "SOC · Vulnerability analysis · Ethical hacking · TCP/IP networks · Windows/Linux infrastructure · AI agents",
+    "roles": ["Cybersecurity Analyst", "Network Engineer", "SOC Analyst", "Ethical hacking & vulnerabilities", "AI agents for security"],
+    "tagline": "I know networks from the inside: I design them, run them, watch them and look for where they break.",
+    "availability": "Open to networking and cybersecurity roles",
+    "keys": ["SOC operations", "vulnerability hunting", "ethical hacking", "AI agents", "TCP/IP networks", "end-to-end operational perspective"],
+    "summary": [
+      "Qualified Connectivity and Network Engineer with experience in cybersecurity, SOC operations, networking, IT infrastructure, telecommunications and technology project coordination. As a Cybersecurity / SOC Tier 1 Analyst I monitored and analysed events, identified threat patterns, managed and escalated incidents, and supported security platforms.",
+      "I complement defence with an offensive mindset: solid knowledge of ethical hacking and vulnerability hunting, from reconnaissance and enumeration to validating findings with Nmap, Burp Suite, Metasploit and Shodan, always in authorised environments. I add knowledge of AI agents to support analysis, automation and documentation, with human validation of the results.",
+      "My differentiator is combining security with hands-on knowledge of TCP/IP networks, Windows/Linux servers, virtualisation and infrastructure, which lets me understand incidents from an end-to-end operational perspective."
+    ],
+    "stats": [
+      { "value": 8, "suffix": "+", "label": "years in networks, infrastructure and cybersecurity" },
+      { "value": 13, "suffix": "", "label": "security and monitoring tools" },
+      { "value": 24, "suffix": "h", "label": "hackathon, on the winning team" },
+      { "value": 5, "suffix": "", "label": "areas: SOC, networks, infrastructure, telecom and projects" }
+    ],
+    "focus": ["Cybersecurity", "SOC", "Networks", "Vulnerabilities", "AI agents"],
+    "highlights": [
+      { "title": "Defence · Blue team", "text": "Monitoring, first-line analysis, documentation and escalation of client incidents as a SOC Tier 1 analyst.", "where": "SOC Tier 1 · Incidents" },
+      { "title": "Offence · Ethical hacking", "text": "Reconnaissance, enumeration and vulnerability hunting on networks and web applications, in authorised environments.", "where": "Nmap · Burp Suite · Metasploit" },
+      { "title": "Real networks", "text": "Routing, switching, cabling, outside plant and servers: I know what sits behind each alert because I have run it.", "where": "TCP/IP · Cisco · Ubiquiti" },
+      { "title": "AI applied to security", "text": "Knowledge of AI agents to speed up analysis, automation and documentation, with human judgement at the end.", "where": "AI agents · Python" }
+    ],
+    "method": {
+      "title": "How I work",
+      "description": "My method for approaching an environment, whether to defend it or to find its weak points with authorisation. AI agents support each stage; the final call is human.",
+      "steps": [
+        { "name": "Recon", "detail": "Map assets, services and exposure before drawing conclusions." },
+        { "name": "Detect", "detail": "Monitor events and traffic, and separate noise from signal." },
+        { "name": "Analyse", "detail": "Cross-check the alert with network, server and service context." },
+        { "name": "Respond", "detail": "Prioritise, escalate and coordinate with the teams involved." },
+        { "name": "Harden", "detail": "Document findings and propose improvements so it does not recur." }
+      ],
+      "tools": ["Nmap", "Shodan", "Wazuh", "Wireshark / TShark", "TheHive", "AI agents"]
+    },
+    "experience": [
+      {
+        "role": "Access Projects Coordinating Engineer", "company": "INELCOM", "area": "Telecommunications and access networks",
+        "start": "2024-02", "end": "2026-03",
+        "bullets": [
+          "Managed and coordinated telecommunications and access network projects, with technical and operational follow-up at each stage.",
+          "Supervised outside plant projects and took part in P2P projects, ensuring compliance with technical specifications and execution standards.",
+          "Reviewed technical documentation and AutoCAD designs against project requirements.",
+          "Coordinated technical teams, suppliers and stakeholders, aligning priorities, progress and dependencies.",
+          "Resolved issues and applied quality control to the work, maintaining operational continuity."
+        ],
+        "stack": ["Access networks", "Outside plant", "P2P", "AutoCAD", "Quality control", "Supplier management"]
+      },
+      {
+        "role": "Cybersecurity Analyst / SOC Tier 1", "company": "Hunter System Security SpA", "area": "Cybersecurity services",
+        "start": "2022-12", "end": "2023-12",
+        "bullets": [
+          "Monitored and analysed client security events on cybersecurity platforms, performing the initial alert review and classification expected of a SOC Tier 1.",
+          "Identified and analysed threat patterns and potential vulnerabilities, relating events to the context of the affected network, servers and services.",
+          "Managed, documented and escalated internal and client requests and incidents, recording the background needed to continue the analysis.",
+          "Administered and supported security platforms, infrastructure and servers.",
+          "Assisted with the installation and configuration of security solutions."
+        ],
+        "stack": ["SOC Tier 1", "Event monitoring", "Threat analysis", "Incident management", "Escalation", "Vulnerabilities"]
+      },
+      {
+        "role": "IT Management Engineer", "company": "Independent", "area": "Companies and SMEs",
+        "start": "2021-11", "end": "2022-12",
+        "bullets": [
+          "Advised companies and SMEs on ICT, gathering their needs and proposing solutions suited to each operation.",
+          "Administered and supported Windows/Linux systems and servers.",
+          "Resolved issues remotely and implemented small-scale connectivity and structured cabling solutions."
+        ],
+        "stack": ["Windows", "Linux", "Remote support", "Connectivity", "Structured cabling"]
+      },
+      {
+        "role": "Project Engineer", "company": "Pontificia Universidad Católica de Valparaíso (PUCV)", "area": "Higher education",
+        "start": "2019-03", "end": "2021-10",
+        "bullets": [
+          "Organised, deployed and supported networks, systems and technology infrastructure.",
+          "Handled on-site and remote incidents, from diagnosis to service recovery.",
+          "Developed and coordinated network and telecommunications projects to client specifications."
+        ],
+        "stack": ["Networks", "Infrastructure", "Telecommunications", "Incident handling", "Projects"]
+      },
+      {
+        "role": "Network Administrator", "company": "Bluebyte Technologies", "area": "IT services",
+        "start": "2017-04", "end": "2019-01",
+        "bullets": [
+          "Maintained the network and deployed equipment, routers, structured cabling and workstations.",
+          "Set up, maintained and backed up servers, safeguarding data availability.",
+          "Assisted users through remote support and ticket management, covering Windows systems and corporate applications."
+        ],
+        "stack": ["Routers", "Servers", "Backup", "Windows", "Tickets", "Structured cabling"]
+      },
+      {
+        "role": "IT Support", "company": "PUCV · Colegio Rubén Castro · Atlas Export · CFT UCE Valpo", "area": "Additional experience",
+        "start": "2008", "end": "2016",
+        "bullets": [
+          "Supported users, Windows/Microsoft Office, hardware, networks and servers.",
+          "Worked on cabling, routers, and backup and recovery tasks, the practical foundation of my networking profile."
+        ],
+        "stack": ["User support", "Hardware", "Networks", "Backup / Recovery"]
+      }
+    ],
+    "skills": [
+      { "id": "soc", "icon": "shield", "group": "SOC & incident response", "items": ["Event monitoring", "Event analysis", "Alert classification", "Incident management and escalation", "Wazuh", "AlienVault OSSIM", "Security Onion", "Elastic Security", "TheHive"] },
+      { "id": "off", "icon": "bug", "group": "Ethical hacking & vulnerabilities", "items": ["Vulnerability hunting", "Reconnaissance and enumeration", "Kali Linux", "Nmap", "Burp Suite", "Metasploit", "Shodan", "Netcat", "OSINT", "Social engineering"] },
+      { "id": "ai", "icon": "bot", "group": "AI applied to security", "items": ["AI agents", "AI-assisted automation", "AI-supported event analysis", "AI-assisted findings documentation", "Python", "Human validation of results"] },
+      { "id": "net", "icon": "network", "group": "Networks & traffic analysis", "items": ["TCP/IP", "LAN / WAN", "Routing & Switching", "Cisco", "Ubiquiti", "Network security", "Wireshark / TShark", "TCPDump", "Nagios", "Structured cabling", "Outside plant"] },
+      { "id": "infra", "icon": "server", "group": "Infrastructure & systems", "items": ["Windows Server", "Linux", "VMware", "VirtualBox", "Docker", "Backup / Recovery", "Systems administration", "Hardware"] },
+      { "id": "ops", "icon": "briefcase", "group": "Operations & projects", "items": ["Project coordination", "Troubleshooting", "Ticket management", "Remote support", "AutoCAD", "Git / GitHub", "TeamViewer", "AnyDesk"] }
+    ],
+    "education": [
+      { "degree": "Connectivity and Network Engineering", "school": "Duoc UC", "when": "Graduated, 2022" },
+      { "degree": "Network Administrator / Information and Systems Security", "school": "Duoc UC", "when": "2012 – 2014" }
+    ],
+    "community": [
+      { "icon": "mic", "name": "Speaker", "org": "UPLA Informatics Week", "desc": "Talk on social engineering and network security.", "tags": ["social-engineering", "networks"] },
+      { "icon": "trophy", "name": "Winning team", "org": "Duoc UC Hackathon · 24 hours", "desc": "Inclusion technology solution that interprets voice and sign language images.", "tags": ["hackathon", "inclusion"] },
+      { "icon": "users", "name": "Founding member", "org": "OpenHack Chile", "desc": "Participation in regional cybersecurity initiatives.", "tags": ["community", "cybersecurity"] }
+    ],
+    "ui": {
+      "nav": { "about": "Profile", "method": "Method", "experience": "Experience", "skills": "Arsenal", "community": "Community", "contact": "Contact" },
+      "about": "Professional profile", "experience": "Professional experience", "skills": "Technical arsenal", "community": "Achievements & community",
+      "education": "Education", "contact": "Shall we open a secure channel?",
+      "contactText": "I want to join a networking or cybersecurity team: SOC, vulnerability analysis, network security or infrastructure. Write to me and let's talk.",
+      "downloadCv": "Download CV", "copied": "Email copied! Paste it in your mail app", "present": "Present",
+      "searchPlaceholder": "Search tools, companies, roles… (e.g. Wazuh, SOC, Cisco)", "searchHint": "Search", "noResults": "No results for", "results": "results",
+      "filterAll": "All", "years": "years", "years1": "year", "months": "months", "months1": "month",
+      "terminalHint": "⌘K to search · ` for the terminal · there is a hidden mini CTF and a code ↑↑↓↓←→←→BA",
+      "terminalWelcome": "Logged in as guest. Type 'help' for commands, or 'ctf' if you like challenges.",
+      "highlights": "What I bring", "tools": "Tools", "lastRole": "Latest role", "contactCta": "Contact", "dockRole": "Networks · Cybersecurity",
+      "writeGmail": "Write in Gmail", "linkedinMsg": "Message on LinkedIn", "clickToCopy": "Click to copy",
+      "location": "Location", "degree": "Degree", "focus": "Focus", "detail": "details", "pause": "Pause", "play": "Play",
+      "palMove": "navigate", "palOpen": "open", "ctfTitle": "Mini CTF: find the 3 flags", "ctfText": "This site hides three flags, in plain sight for anyone who knows where to look. Open the terminal and type ctf to begin.", "ctfBtn": "Open terminal"
+    },
+    "konami": {
+      "name": "Red Team mode",
+      "breach": [
+        "$ nmap -sV firewall.hr.local",
+        "22/tcp    open   curiosity",
+        "443/tcp   open   cybersecurity-vacancy",
+        "1337/tcp  open   interview-coffee",
+        "[*] Trying default password: 'cv_final_v7_really_final' ...",
+        "[+] Credentials accepted",
+        "[*] Escalating privileges: candidate -> interview ...",
+        "[+] Root session opened"
+      ],
+      "granted": "ACCESS GRANTED",
+      "skip": "click or press a key to skip",
+      "file": "DECLASSIFIED FILE",
+      "playerClass": "Networks · Blue team · Ethical hacking",
+      "clearance": "ROOT LEVEL",
+      "statsTitle": "Attributes",
+      "stats": [
+        { "name": "Networks and infrastructure", "value": 95 },
+        { "name": "Vulnerability hunting", "value": 90 },
+        { "name": "SOC monitoring and incidents", "value": 85 },
+        { "name": "Social engineering and OSINT", "value": 85 },
+        { "name": "Project coordination", "value": 85 },
+        { "name": "AI agents", "value": 80 }
+      ],
+      "statsNote": "Self-assessment, just for fun",
+      "abilitiesTitle": "Loaded modules",
+      "abilities": ["Seeing the whole network behind an alert", "Thinking like an attacker, acting as a defender", "Translating findings into business language", "Using AI agents without letting go of the wheel"],
+      "questsTitle": "Missions",
+      "quests": [
+        { "label": "24-hour hackathon", "value": "WIN" },
+        { "label": "Talk at UPLA", "value": "SPEAKER" },
+        { "label": "OpenHack Chile", "value": "FOUNDER" },
+        { "label": "Hunter System Security", "value": "SOC T1" }
+      ],
+      "pitchTitle": "Summary for your ATS",
+      "pitch": "Billy Alarcón — Connectivity and Network Engineer focused on cybersecurity. Experience as a SOC Tier 1 Analyst (monitoring, analysis and incident escalation), network and server administration, and telecommunications project coordination. Knowledge of ethical hacking, vulnerability hunting and AI agents. Tools: Wazuh, OSSIM, Security Onion, Elastic Security, TheHive, Wireshark, Nmap, Burp Suite, Metasploit. {location} · {email} · {linkedin} · {website}",
+      "copyPitch": "Copy summary", "pitchCopied": "Summary copied", "invite": "Invite to interview",
+      "inviteSubject": "Interview invitation — Networks / Cybersecurity",
+      "inviteBody": "Hi Billy,\n\nI saw your CV online and would like to talk about an opportunity.\n\nCompany:\nRole:\nWork mode:\nAvailability for a call:\n\nBest regards,",
+      "download": "Download CV", "close": "Close", "hint": "ESC to end session"
+    }
+  }
+}

@@ -1,5 +1,6 @@
 import { launchKonami } from './konami.js';
 import { netField } from './background.js';
+import { switchTheme } from './theme.js';
 
 /* =========================================================
    Billy Alarcón — lógica del sitio
@@ -508,7 +509,7 @@ const CMDS = {
   contact: () => `mail ${esc(DATA.meta.email)}\n in ${esc(DATA.meta.linkedin)}`,
   cv: () => { $('#cvPdf').click(); return 'downloading…'; },
   lang: () => { setLang(lang === 'es' ? 'en' : 'es'); return `lang → ${lang}`; },
-  theme: () => { toggleTheme(); return `theme → ${document.documentElement.dataset.theme}`; },
+  theme: () => `theme → ${toggleTheme()}`,
   date: () => new Date().toString(),
   clear: () => { $('#termBody').innerHTML = ''; return null; },
   exit: () => { $('#terminal').hidden = true; return null; },
@@ -532,8 +533,12 @@ function toast(msg) { const t = $('#toast'); t.textContent = msg; if (t.showPopo
 async function copyEmail() { try { await navigator.clipboard.writeText(DATA.meta.email); toast(D.ui.copied); } catch { toast(DATA.meta.email); } }
 function toggleTheme() {
   const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-  const apply = () => { document.documentElement.dataset.theme = next; localStorage.setItem('ba:theme', next); };
-  morph(apply);
+  switchTheme(next, $('#themeBtn'), () => {
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem('ba:theme', next);
+    $('meta[name="theme-color"]').content = next === 'dark' ? '#0a1118' : '#eef4f6';
+  });
+  return next;
 }
 function setLang(l) {
   lang = l; localStorage.setItem('ba:lang', l);

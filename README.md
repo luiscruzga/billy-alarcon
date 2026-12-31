@@ -15,6 +15,7 @@ Para usar una foto real, guárdala en `assets/img/` y cambia `meta.photo` y `met
 ## Extras
 
 - Buscador `⌘K` / `Ctrl+K`, terminal con la tecla `` ` ``, ES / EN, tema oscuro y claro
+- Cambio de tema con onda hexagonal y títulos que se descifran (`assets/js/theme.js`)
 - Fondo de topología de red que reacciona al mouse y a los clics
 - Mini CTF con tres flags (comando `ctf` en la terminal)
 - Código Konami `↑↑↓↓←→←→BA`: Modo Red Team (en móvil, tocar la credencial 7 veces). Es solo una animación

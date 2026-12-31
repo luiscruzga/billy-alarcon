@@ -455,6 +455,18 @@ dialog::backdrop { background: rgba(3, 9, 13, .65); overflow: hidden; overscroll
 .dock-btn:not(.primary):hover { background: var(--ink); color: var(--paper); }
 .dock-on .toast { bottom: 88px; }
 
+/* cambio de tema (assets/js/theme.js): el tema nuevo se abre en un hexágono desde el botón.
+   Entre ambos temas queda un hueco que deja ver el fondo de ::view-transition: es el borde luminoso */
+.theme-switch, .theme-switch * { transition: none !important; }
+.theme-switch .skill-card { view-transition-name: none !important; }
+.theme-switch::view-transition { background: linear-gradient(120deg, #22d3e6, #7ee787 50%, #22d3e6); }
+.theme-switch::view-transition-group(root) { animation: none; }
+.theme-switch::view-transition-old(root), .theme-switch::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+@media (prefers-reduced-motion: no-preference) {
+  .theme-switch #themeBtn svg { animation: themeIcon .9s cubic-bezier(.2, .9, .3, 1.2); }
+}
+@keyframes themeIcon { from { transform: rotate(-200deg) scale(.2); } }
+
 /* filtros con View Transitions */
 ::view-transition-group(*) { animation-duration: .38s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
 

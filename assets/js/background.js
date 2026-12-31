@@ -92,6 +92,12 @@ export function netField() {
   if (reduced || !finePointer) return;
   addEventListener('pointermove', (e) => { m.tx = e.clientX; m.ty = e.clientY; wake(); }, { passive: true });
   document.documentElement.addEventListener('pointerleave', () => { m.tx = m.ty = -9999; wake(); });
+  // ráfaga desde un punto: la usa el cambio de tema
+  addEventListener('net:burst', ({ detail: { x, y } }) => {
+    nodes.map((n, i) => [Math.hypot(n.x - x, n.y - y), i]).sort((a, b) => a[0] - b[0]).slice(0, 14)
+      .forEach(([, i]) => nodes[i].to.forEach((b) => packets.push({ a: i, b, t: 0, hop: 0 })));
+    wake();
+  });
   addEventListener('pointerdown', (e) => {
     if (e.target.closest?.('dialog, .terminal') || packets.length > 60) return;
     let best = 0, bd = Infinity;
